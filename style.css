@@ -1,0 +1,148 @@
+body {
+    margin: 0; /*zerar a margem de todo do documento*/
+    padding: 0; /*zerar o espaçamento de todo do documento*/
+    height: 100vh;
+    width: 100vw;
+    background: radial-gradient(circle,rgba(71, 56, 26, 1) 1%, rgba(10, 0, 0, 1) 100%);
+    
+   
+}
+
+
+
+
+
+
+
+
+header {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    
+}
+
+header h1{
+    color: #FF0808;
+}
+
+
+
+
+
+
+
+
+
+/*------FORMATAÇÃO DO CONTAINER------*/
+.container{
+    height: 460px; /* Altura do Container*/
+    width:800px; /*Largura do Container*/
+    overflow: hidden; /*Esconder o que passa do espaço do container*/
+    position: absolute; /* Torna possível alterar a posição do container*/
+    transform: translate(-50%, -50%); /*alterar a posição do eixo*/
+    top: 50%; /*distância a partir do topo da página*/
+    left: 50%; /*distância a partir da esquerda da página*/
+    /* box-shadow: 10px 10px 10px red; */
+    /* box-shadow: blue 0px 0px 0px 2px inset, rgb(255, 255, 255) 10px -10px 0px -3px, rgb(31, 193, 27) 10px -10px, rgb(255, 255, 255) 20px -20px 0px -3px, rgb(255, 217, 19) 20px -20px, rgb(255, 255, 255) 30px -30px 0px -3px, rgb(255, 156, 85) 30px -30px, rgb(255, 255, 255) 40px -40px 0px -3px, rgb(255, 85, 85) 40px -40px; */
+    -webkit-box-shadow: 4px -4px 15px 0px #FF1F1F, 12px -11px 7px 0px #FF9376, 20px -5px 7px 0px #FFE264, 20px 6px 7px 0px #F6FF33, 13px 12px 17px 0px #FF9527, 2px 17px 17px 0px #FF0000, -9px 21px 18px 0px #FFF212, -9px 6px 11px 0px #FF0808, -11px -9px 11px 0px #FFFA17, -11px -9px 11px 0px #FFFA17, 5px 5px 15px 5px rgba(0,0,0,0); 
+box-shadow: 4px -4px 15px 0px #FF1F1F, 12px -11px 7px 0px #FF9376, 20px -5px 7px 0px #FFE264, 20px 6px 7px 0px #F6FF33, 13px 12px 17px 0px #FF9527, 2px 17px 17px 0px #FF0000, -9px 21px 18px 0px #FFF212, -9px 6px 11px 0px #FF0808, -11px -9px 11px 0px #FFFA17, -11px -9px 11px 0px #FFFA17, 5px 5px 15px 5px rgba(0,0,0,0);
+}
+
+
+
+
+
+
+
+
+
+/*------FORMATAÇÃO  DA BARRA DE NAVEGAÇÃO (LOCALIZAÇÃO)------*/
+.navegacao {
+    position: absolute; /*Posição em relação ao container*/
+    bottom: 20px; /*Distância a partir da base*/
+    left: 50%; /*Distância a partir da esquerda*/
+    transform:translate(-50%); /*Alterar o eixo principal*/
+    display: flex; /*Colocar o conteúdo lado a lado*/
+   
+}
+
+
+
+
+
+
+
+
+/*------FORMATAÇÃO  DOS INDICADORES DA NAVEGAÇÃO------*/
+.bar {
+    background-color: #ffffff80; /*Plano de Fundo do indicador*/
+    width: 30px; /*largura do indicador*/
+    height: 5px; /*Altura do indicador*/
+    margin: 6px; /*Espaço entre os indicadores*/
+    transition: .3s; /*Transição no hover*/
+    cursor: pointer; /*Ponteiro do Mouse */
+    
+}
+
+/*------FORMATAÇÃO  DA BARRA DE NAVEGAÇÃO------*/
+.bar:hover{
+    background-color: #838174; /*Alteração do BG*/
+    
+}
+
+
+
+
+
+
+
+
+/*------FORMATAÇÃO  DA BARRA DE NAVEGAÇÃO------*/
+input {
+    display: none; /*Ocultar as input do tipo Radio*/
+}
+
+/*------FORMATAÇÃO  DA BARRA DE NAVEGAÇÃO------*/
+.imagens {
+    display: flex; /*Posiciona uma imagem ao lado da outra*/
+    width: 600%; /*define o tamanho da div imagens*/
+    height: 100%; /*define a altura a div imagens*/
+}
+
+/*------FORMATAÇÃO  DA BARRA DE NAVEGAÇÃO------*/
+.imagem {
+    width: 16.6666666667%; /*Define a proporção do tamanho de cada imagem em relação ao elemento pai*/
+    transition: .5s cubic-bezier(0.075, 0.82, 0.165, 1); /*efeito na transição das imagens*/
+}
+
+/*------FORMATAÇÃO  DA BARRA DE NAVEGAÇÃO------*/
+.imagem img {
+    width: 100%; /*ajusta o tamanho da imagem dentro do container*/
+    height: 100%; /*ajusta o tamanho da imagem dentro do container*/
+}
+
+
+/*------FORMATAÇÃO  DA BARRA DE NAVEGAÇÃO------*/
+#imagem1:checked ~ .img1 {
+    margin-left: 0; /*alteração na margem esquerda*/
+}
+
+#imagem2:checked ~ .img1 {
+    margin-left: -16.6666666667%;
+}
+
+#imagem3:checked ~ .img1 {
+    margin-left: -33.3333333333%;
+}
+
+#imagem4:checked ~ .img1 {
+    margin-left: -50%;
+}
+
+#imagem5:checked ~ .img1 {
+    margin-left: -66.6666666667%;
+}
+
+#imagem6:checked ~ .img1 {
+    margin-left: -83.3333333333%;
+}

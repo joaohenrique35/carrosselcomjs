@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <script type="text/javascript"
+        src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.js"></script>
+
+
+
+        
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Carrossel de Imagens </title>
+</head>
+
+<Body>
+
+    <header>
+        <h1>Fotos em Carrossel</h1>
+
+    </header>
+
+
+
+    <div class="container">
+
+        <!--------------------------------------------------------------->
+        <div class="imagens">
+            <input type="radio" name="radio" id="imagem1" checked>
+            <input type="radio" name="radio" id="imagem2">
+            <input type="radio" name="radio" id="imagem3">
+            <input type="radio" name="radio" id="imagem4">
+            <input type="radio" name="radio" id="imagem5">
+            <input type="radio" name="radio" id="imagem6">
+            <!--------------------------------------------------------------->
+
+
+
+            <!--------------------------------------------------------------->
+
+            <div class="imagem img1">
+                <img src="img (3).jpg" alt="Descrição da imagem">
+            </div>
+
+            <div class="imagem">
+                <img src="img (4).jpg" alt="Descrição da imagem">
+            </div>
+
+            <div class="imagem">
+                <img src="img (5).jpg" alt="Descrição da imagem">
+            </div>
+
+            <div class="imagem">
+                <img src="img (6).jpg" alt="Descrição da imagem">
+            </div>
+
+            <div class="imagem">
+                <img src="img (7).jpg" alt="Descrição da imagem">
+            </div>
+
+            <div class="imagem">
+                <img src="img (8).JPG" alt="Descrição da imagem">
+            </div>
+        </div>
+
+
+
+        <!--------------------------------------------------------------->
+
+
+
+        <!--------------------------------------------------------------->
+        <div class="navegacao">
+            <label class="bar" for="imagem1"></label>
+            <label class="bar" for="imagem2"></label>
+            <label class="bar" for="imagem3"></label>
+            <label class="bar" for="imagem4"></label>
+            <label class="bar" for="imagem5"></label>
+            <label class="bar" for="imagem6"></label>
+        </div>
+        <!--------------------------------------------------------------->
+
+
+    </div>
+
+    <script type="text/javascript">
+        VanillaTilt.init(document.querySelectorAll("body"),{
+            scale: 1.01, //escala
+            reverse: true, //direção
+            glare: false, //brilho
+            "maxglare": 0.5, //opacidade
+        });
+    </script>
+
+
+</Body>
+
+</html>
